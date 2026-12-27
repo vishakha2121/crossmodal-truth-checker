@@ -54292,35 +54292,3 @@ var/
 wheels/
 *.egg-info/
 .installed.cfg
-*.egg
-MANIFEST
-
-# Virtual Environments
-venv/
-env/
-ENV/
-.venv/
-.conda/
-
-# Environment Variables (SECRETS - NEVER PUSH)
-.env
-.env.local
-.env.development
-.env.production
-backend/.env
-frontend/.env
-
-# Database (Local SQLite)
-*.db
-*.sqlite
-*.sqlite3
-backend/db/contradiction.db
-
-# Uploaded Files & Processed Media
-backend/uploads/
-backend/uploads/texts/*
-backend/uploads/images/*
-backend/uploads/audios/*
-backend/uploads/videos/*
-backend/uploads/frames/*
-!backend/uploads/.gitkeep
