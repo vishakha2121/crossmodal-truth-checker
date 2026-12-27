@@ -52423,25 +52423,3 @@ logs/
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
-pip-log.txt
-pip-delete-this-directory.txt
-
-# Testing / Coverage
-.pytest_cache/
-.coverage
-htmlcov/
-.tox/
-.nox/
-coverage.xml
-*.cover
-.hypothesis/
-
-# OS / IDE Specific
-.DS_Store
-Thumbs.db
-.idea/
-.vscode/
-*.swp
-*.swo
-*~
-
